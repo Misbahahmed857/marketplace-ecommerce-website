@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import { products, testimonials } from '@/data/products';
-import { Star, Minus, Plus, CheckCircle2, Heart, ShoppingCart, ChevronDown, ThumbsUp, MessageCircle } from 'lucide-react';
+import { Star, Minus, Plus, CheckCircle2, Heart } from 'lucide-react';
 import Image from 'next/image';
 import { useCart } from '@/context/CartContext';
 import RecommendedProducts from '@/components/RecommendedProducts';

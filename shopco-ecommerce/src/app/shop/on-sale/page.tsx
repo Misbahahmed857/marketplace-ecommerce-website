@@ -1,6 +1,7 @@
 'use client';
 import { products } from '@/data/products';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function OnSalePage() {
   const saleProducts = products.filter(p => p.originalPrice);
@@ -11,7 +12,7 @@ export default function OnSalePage() {
         {saleProducts.map(product => (
           <Link key={product.id} href={`/products/${product.id}`} className="block group">
             <div className="bg-white rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden">
-              <img src={product.image} alt={product.name} className="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-300" />
+              <Image src={product.image} alt={product.name} width={400} height={224} className="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-300" />
               <div className="p-4">
                 <h2 className="font-semibold text-gray-900 mb-2 line-clamp-1">{product.name}</h2>
                 <div className="flex items-center gap-2 mb-2">

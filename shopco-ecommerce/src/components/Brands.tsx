@@ -1,4 +1,5 @@
 import { brands } from '@/data/products';
+import Image from 'next/image';
 
 const Brands = () => {
   return (
@@ -27,14 +28,13 @@ const Brands = () => {
         </div>
         
         {/* Alternative: If you want to use actual brand logos */}
-        
-        {/* <div className="flex flex-wrap justify-center items-center gap-8 lg:gap-16 opacity-60">
-          <img src="/brands/versace.svg" alt="Versace" className="h-12 lg:h-16" />
-          <img src="/brands/zara.svg" alt="Zara" className="h-12 lg:h-16" />
-          <img src="/brands/gucci.svg" alt="Gucci" className="h-12 lg:h-16" />
-          <img src="/brands/prada.svg" alt="Prada" className="h-12 lg:h-16" />
-          <img src="/brands/calvin-klein.svg" alt="Calvin Klein" className="h-12 lg:h-16" />
-        </div> */}
+        <div className="flex flex-wrap justify-center items-center gap-8 lg:gap-16 opacity-60">
+          <Image src="/brands/versace.svg" alt="Versace" width={64} height={64} className="h-12 lg:h-16 w-auto" />
+          <Image src="/brands/zara.svg" alt="Zara" width={64} height={64} className="h-12 lg:h-16 w-auto" />
+          <Image src="/brands/gucci.svg" alt="Gucci" width={64} height={64} className="h-12 lg:h-16 w-auto" />
+          <Image src="/brands/prada.svg" alt="Prada" width={64} height={64} className="h-12 lg:h-16 w-auto" />
+          <Image src="/brands/calvin-klein.svg" alt="Calvin Klein" width={64} height={64} className="h-12 lg:h-16 w-auto" />
+        </div>
        
       </div>
       <div className="text-center mt-8">

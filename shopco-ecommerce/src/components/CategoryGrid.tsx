@@ -1,5 +1,6 @@
 import { ArrowRight } from 'lucide-react';
 import { categories } from '@/data/products';
+import Image from 'next/image';
 
 const CategoryGrid = () => {
   return (
@@ -22,9 +23,10 @@ const CategoryGrid = () => {
             >
               {/* Category Image */}
               <div className="relative h-80 overflow-hidden">
-                <img
+                <Image
                   src={category.image}
                   alt={category.name}
+                  fill
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 />
                 

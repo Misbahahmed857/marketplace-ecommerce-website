@@ -3,9 +3,10 @@
 import { useState, useRef } from 'react';
 import { Star, ChevronLeft, ChevronRight } from 'lucide-react';
 import { testimonials } from '@/data/products';
+import Image from 'next/image';
 
 const Testimonials = () => {
-  const [currentIndex, setCurrentIndex] = useState(0);
+  const [currentIndex] = useState(0);
   const scrollContainerRef = useRef<HTMLDivElement>(null);
 
   const scrollToNext = () => {
@@ -92,14 +93,16 @@ const Testimonials = () => {
 
               {/* Review Text */}
               <p className="text-gray-700 mb-6 leading-relaxed">
-                "{testimonial.review}"
+                &quot;{testimonial.review}&quot;
               </p>
 
               {/* Customer Info */}
               <div className="flex items-center gap-4">
-                <img
+                <Image
                   src={testimonial.avatar}
                   alt={testimonial.name}
+                  width={48}
+                  height={48}
                   className="w-12 h-12 rounded-full object-cover"
                 />
                 <div>

@@ -4,14 +4,14 @@ import { useState, useCallback } from 'react';
 import { products } from '@/data/products';
 import ProductCard from '@/components/ProductCard';
 import Filters from '@/components/Filters';
-import { ChevronDown, LayoutGrid, List } from 'lucide-react';
+import { LayoutGrid, List } from 'lucide-react';
 
 const ShopPage = () => {
   const [filteredProducts, setFilteredProducts] = useState(products);
   const [sortOption, setSortOption] = useState('most-popular');
   const [viewMode, setViewMode] = useState('grid');
 
-  const handleFilterChange = useCallback((filters: any) => {
+  const handleFilterChange = useCallback((filters: Record<string, unknown>) => {
     // In a real app, this would be a more complex filtering logic
     let tempProducts = [...products];
 
